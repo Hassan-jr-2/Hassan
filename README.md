@@ -1,4 +1,4 @@
-![Profile](https://r2.nomapos.com/test1/github.png)
+![Profile](./github.png)
 # Hi, I'm Abdiladif Hassan Hassan 👋
 
 <p>

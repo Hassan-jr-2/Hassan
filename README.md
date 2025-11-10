@@ -10,50 +10,8 @@
   </a>
 </p>
 
-I'm an **AI/ML and Software Engineer** specializing in building and deploying end-to-end intelligent applications. I bridge the gap between complex AI/ML systems and high-performance, full-stack web development.
+I'm an **AI/ML and Software Engineer** with a **First Class Honours** degree in Computer Science specializing in building and deploying end-to-end intelligent applications. I bridge the gap between complex AI/ML systems and full-stack web development.
 
-I am a recent **First Class Honours** graduate in Computer Science from the University of Nairobi. I thrive on solving hard problems, from architecting real-time offline-first data synchronization to building autonomous AI agents that can market and sell products.
-
----
-
-## 🚀 My Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Hassan-jr/Aura">Aura: The Autonomous AI Product Persona</a></h3>
-      <p>My final year project that transforms static products into "living" digital entities. Aura autononomously manages its own sales and marketing lifecycle.</p>
-      <ul>
-        <li><b>Autonomous Marketing:</b> Uses a fine-tuned LoRA diffusion model (Generative AI) to create and post its own promotional images.</li>
-        <li><b>Autonomous Sales:</b> Uses an LLM with function-calling to act as a sales agent—handling client chats, giving discounts, issuing invoices, and scheduling meetings.</li>
-        <li><b>Full Stack & Deployment:</b> Built with Next.js (TypeScript), MongoDB, and deployed as a Dockerized microservice architecture on Runpod Serverless (GPU) and Vercel.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-        <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Hassan-jr/react-native-manage-external-storage">Open Source: react-native-manage-external-storage</a></h3>
-      <p>An open-source package I authored and maintain, published on npm, to solve a critical problem for the React Native community.</p>
-      <ul>
-        <li><b>Problem:</b> React Native lacks a simple API to manage all files on Android, forcing developers to write complex native Java/Kotlin code.</li>
-        <li><b>Solution:</b> This package bridges the native Java code to provide a simple, unified JavaScript/TypeScript API for all file operations (create, read, write, delete) and permission handling.</li>
-      </ul>
-      <br>
-      <p>
-        <a href="https://www.npmjs.com/package/react-native-manage-external-storage"><img src="https://img.shields.io/npm/v/react-native-manage-external-storage.svg?style=for-the-badge&color=CC3534&logo=npm" alt="npm"></a>
-        <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
-        <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-      </p>
-    </td>
-  </tr>
-</table>
-
----
 
 ## 🛠️ My Tech Stack
 
@@ -98,6 +56,6 @@ I am a recent **First Class Honours** graduate in Computer Science from the Univ
 ## 📊 My GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Hassan-jr&show_icons=true&theme=radical&border_color=1F222E&bg_color=1F222E&title_color=F8D866&icon_color=F8D866&text_color=FFF" alt="Adan Hassan's GitHub Stats">
+  <img width="48%" src="https://githubstats-lake.vercel.app/api?username=Hassan-jr&show_icons=true&theme=radical&border_color=1F222E&bg_color=1F222E&title_color=F8D866&icon_color=F8D866&text_color=FFF&count_private=true&include_all_commits=true&rank_icon=percentile" alt="Adan Hassan's GitHub Stats">
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hassan-jr&layout=compact&theme=radical&border_color=1F222E&bg_color=1F222E&title_color=F8D866&icon_color=F8D866&text_color=FFF" alt="Top Languages">
 </p>

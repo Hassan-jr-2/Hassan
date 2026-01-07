@@ -1,5 +1,5 @@
 ![Profile](./github.png)
-# Hi, I'm Abdiladif Hassan Hassan 👋
+# Hi, I'm Abdiladif Hassan Adan 👋
 
 <p>
   <a href="https://www.linkedin.com/in/hassanjr">
